@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Hai Mình — Game cho hai người",
+  "short_name": "Hai Mình",
+  "description": "Trò chơi câu hỏi dành cho hai người.",
+  "lang": "vi",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080d20",
+  "theme_color": "#080d20",
+  "icons": [
+    { "src": "app-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}

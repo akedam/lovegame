@@ -1,0 +1,322 @@
+[
+  {
+    "title": "Thật và thách",
+    "icon": "🎲",
+    "topics": [
+      {
+        "title": "Sự thật",
+        "icon": "❔",
+        "cards": [
+          "Kỷ niệm đáng nhớ nhất của bạn về lần đầu chúng ta gặp nhau là gì?",
+          "Điều đầu tiên đã thu hút bạn ở mình là gì? (Về ngoại hình hoặc tính cách!)",
+          "Nếu tình yêu của chúng ta là một bài hát, đó sẽ là bài nào và tại sao?",
+          "Theo bạn, hành động lãng mạn nhất mình từng làm cho bạn là gì?",
+          "Thói quen nhỏ nào của mình khiến bạn thầm mỉm cười (hoặc hơi nhăn mặt, thành thật nhé!)?",
+          "Nếu ngày mai chúng ta trúng số, điều điên rồ đầu tiên chúng ta sẽ làm cùng nhau là gì?",
+          "Kỷ niệm đẹp nhất của bạn trong kỳ nghỉ/buổi đi chơi gần đây nhất của chúng ta là gì?",
+          "Có ước mơ nào bạn nhất định muốn thực hiện cùng mình không?",
+          "Phẩm chất nào ở mình mà bạn yêu thích nhất?",
+          "Còn tật xấu nho nhỏ nào bạn thấy \"dễ thương\" nhất (hoặc chịu được!)?",
+          "Điều gì khiến bạn cảm thấy được yêu thương và trân trọng nhất trong mối quan hệ của chúng ta?",
+          "Lời khen tuyệt vời nhất mình từng dành cho bạn là gì?",
+          "Nếu chúng ta tạo ra một \"truyền thống cặp đôi\" của riêng mình, đó sẽ là gì?",
+          "Bộ phim hoặc series nào khiến bạn nghĩ đến chúng ta nhiều nhất?",
+          "Bạn muốn chúng ta thử lại điều gì cùng nhau (nhà hàng, hoạt động...)?",
+          "Nơi nào bạn thích nhất để dành thời gian chỉ có hai chúng ta?",
+          "Bạn sẽ mô tả mối quan hệ của chúng ta bằng 3 từ nào?",
+          "Chuyện hài hước nhất đã xảy ra với chúng ta là gì?",
+          "Có điều gì mới mẻ bạn muốn học cùng mình không (khiêu vũ, nấu ăn, một ngôn ngữ mới...)?",
+          "Ngôn ngữ tình yêu chính của bạn là gì? (Lời khen, thời gian chất lượng, quà tặng, sự phục vụ, cử chỉ âu yếm...) Bạn có nghĩ mình biết của bạn không?",
+          "Thử thách lớn nhất mà chúng ta đã cùng nhau vượt qua là gì?",
+          "Nếu có thể sống lại một ngày trong câu chuyện tình của chúng ta, bạn sẽ chọn ngày nào?",
+          "Điều gì mình làm chắc chắn sẽ khiến bạn bật cười?",
+          "Điều ngẫu hứng nhất bạn muốn làm cùng mình sớm thôi là gì?",
+          "Bạn hình dung một cuối tuần hoàn hảo chỉ có hai chúng ta sẽ như thế nào?",
+          "Biệt danh bí mật nào bạn muốn đặt cho mình (hoặc đã đặt rồi)?",
+          "Có nỗi sợ nào bạn đã vượt qua nhờ có mình/mối quan hệ của chúng ta không?",
+          "Điều quan trọng nhất bạn học được về tình yêu khi ở bên mình là gì?",
+          "Nếu phải chọn một con vật biểu tượng cho cặp đôi chúng ta, đó sẽ là con gì?",
+          "Món ăn nào bạn thích nhất khi mình nấu cho bạn (hoặc bạn nấu cho mình)?",
+          "Bạn nhớ điều gì nhất khi chúng ta không ở bên nhau?",
+          "Bạn sẽ đưa ra lời khuyên gì cho \"chúng ta\" của những ngày đầu hẹn hò?",
+          "Bài hát nào khiến bạn vui vẻ và nghĩ đến mình?",
+          "Nếu chúng ta thực hiện một chuyến phượt, điểm đến đầu tiên sẽ là đâu?",
+          "Điều bất ngờ nhất bạn khám phá ra ở mình là gì?",
+          "Có dự án nào (dù lớn hay nhỏ) bạn muốn chúng ta bắt đầu cùng nhau không?",
+          "Định nghĩa của bạn về một buổi tối lãng mạn thành công là gì?",
+          "Điều gì khiến bạn tự hào về chúng ta với tư cách là một cặp đôi?",
+          "Món quà ý nghĩa nhất mình từng tặng bạn là gì (không nhất thiết phải là món đắt nhất)?",
+          "Nếu chúng ta hoán đổi cuộc sống cho nhau trong một ngày, điều đầu tiên bạn sẽ làm là gì?",
+          "Kiểu ôm yêu thích của bạn là gì?",
+          "Có thói quen nào từ thời độc thân mà bạn (vẫn còn) giữ lại một chút không?",
+          "Lời khuyên tốt nhất bạn từng cho mình là gì?",
+          "Nếu chúng ta tạo ra một loại cocktail đặc trưng cho cặp đôi mình, thành phần sẽ là gì?",
+          "Bạn ngưỡng mộ điều gì trong cách mình xử lý một số tình huống?",
+          "Có nơi nào bạn mơ ước được đưa mình đến không?",
+          "Khoảnh khắc yêu thích trong ngày của bạn để ở bên mình là gì?",
+          "Nếu chúng ta cùng nhau ngắm sao, bạn sẽ ước điều gì cho chúng ta?",
+          "Điều gì làm mình trở nên độc nhất trong mắt bạn?",
+          "Nếu phải mô tả mình cho một người lạ trong một câu, bạn sẽ nói gì?",
+          "Tưởng tượng táo bạo nhất của bạn (có thể thú nhận và thực hiện cùng nhau) là gì?",
+          "Ngay bây giờ, điểm nào trên cơ thể mình khiến bạn mê mẩn nhất?"
+        ]
+      },
+      {
+        "title": "Thử thách",
+        "icon": "⚡",
+        "cards": [
+          "Mát-xa vai (hoặc chân!) cho mình trong 3 phút. Bấm giờ nhé!",
+          "Thì thầm vào tai mình ba điều bạn đặc biệt yêu thích ở mình hôm nay.",
+          "Tái hiện lại nụ hôn đầu tiên của chúng ta (kể cả khi nó có hơi ngô nghê!).",
+          "Khiêu vũ một điệu chậm với mình, ngay cả khi không có nhạc (chúng ta sẽ hát trong đầu!).",
+          "Chuẩn bị cho mình một món ăn nhẹ bất ngờ với những gì bạn tìm thấy trong tủ lạnh/tủ bếp.",
+          "Viết một mẩu giấy ngọt ngào và giấu trong túi áo, túi xách hoặc dưới gối của mình.",
+          "Hôn mình ở một nơi bất ngờ nhất có thể (khuỷu tay, chóp mũi, đầu gối...). Hãy sáng tạo!",
+          "Chọn một bài hát (khiến bạn nghĩ đến chúng ta hoặc chỉ là một bài bạn thích) và hát tặng mình (dù hát dở!) hoặc hát nhép một cách say đắm.",
+          "Nhìn sâu vào mắt mình trong một phút mà không được cười hay quay đi. (Khó hơn bạn nghĩ đấy!)",
+          "Dành cho mình 5 lời khen chân thành và cụ thể về tính cách hoặc ngoại hình của mình.",
+          "Dùng ngón tay vẽ một trái tim nhỏ (hoặc thứ gì đó dễ thương) lên tay hoặc má mình.",
+          "Gửi cho mình một tin nhắn SMS hoặc tin nhắn thoại siêu dễ thương hoặc hơi \"hư\" một chút, ngay bây giờ.",
+          "Chọn một món đồ của mình (áo thun, khăn choàng, mũ...) và mặc nó một cách khác người cho đến lượt tiếp theo.",
+          "Cho mình nghe một bài hát bạn cực thích mà có thể mình chưa biết, và giải thích tại sao bạn lại thích nó.",
+          "Kể cho mình một câu chuyện cười (dù nó nhạt nhẽo, mục đích là để làm mình cười!).",
+          "Cho mình một cái ôm THẬT CHẶT kéo dài ít nhất 30 giây. Không nói gì cả.",
+          "Đề xuất một ý tưởng cụ thể và hay ho cho buổi hẹn hò/đi chơi tiếp theo của chúng ta.",
+          "Tìm ra ba điểm chung của chúng ta mà có thể trước đây ta chưa bao giờ nghĩ đến.",
+          "Để mình chọn bộ phim, series hoặc bản nhạc tiếp theo chúng ta sẽ cùng thưởng thức.",
+          "Trao cho mình một nụ hôn nồng cháy như trong phim. Diễn!",
+          "Chụp một bức ảnh hài hước hoặc dễ thương của hai chúng ta ngay bây giờ.",
+          "Thì thầm một bí mật nhỏ (vui hoặc dễ thương) vào tai mình.",
+          "Bắt chước mình (một cách đáng yêu nhé!) khi mình đang tập trung, mệt mỏi hoặc siêu vui.",
+          "Nắm tay mình cho đến lượt chơi tiếp theo của bạn.",
+          "Nháy mắt với mình một cách quyến rũ hoặc tinh nghịch vào một thời điểm bất ngờ trong 5 phút tới.",
+          "Tạo ra một kiểu bắt tay bí mật chỉ dành cho hai chúng ta.",
+          "Bịt mắt mình và cho mình nếm thử một thứ gì đó (sô cô la, trái cây...).",
+          "Kể lại câu chuyện gặp gỡ của chúng ta như thể đó là phần mở đầu của một bộ phim hoặc tiểu thuyết.",
+          "Đặt cho mình một biệt danh lố bịch nhưng trìu mến cho phần còn lại của buổi tối.",
+          "Mô tả chi tiết buổi hẹn hò lý tưởng của bạn/chúng ta.",
+          "Viết \"Anh yêu em\" / \"Em yêu anh\" (hoặc điều gì đó tương tự) lên một tờ giấy và đưa cho mình một cách thật kịch tính.",
+          "Hôn kiểu Eskimo (cọ mũi vào nhau) với mình đi.",
+          "Chọn một bức ảnh của hai chúng ta mà bạn đặc biệt thích và giải thích lý do.",
+          "Giả vờ là mình trong 2 phút (cách nói chuyện, cử chỉ của mình...).",
+          "Tặng mình một điệu nhảy ngẫu hứng (lố bịch hoặc gợi cảm, tùy bạn chọn!).",
+          "Đọc cho mình nghe một bài thơ tình (ngắn thôi), ngay cả khi bạn tự bịa ra.",
+          "Đập tay với mình rồi biến nó thành một cái vuốt ve trên tay mình.",
+          "Tìm 5 thứ xung quanh chúng ta có màu sắc yêu thích của mình.",
+          "Hôn lên trán mình.",
+          "Cố gắng làm mình cười trong vòng chưa đầy 30 giây, mà không được chạm vào mình.",
+          "Lập danh sách 3 điều bạn mong chờ được làm cùng mình trong tương lai (gần hoặc xa).",
+          "Tạo một playlist nhỏ gồm 3 bài hát cho buổi tối tiếp theo của chúng ta.",
+          "Diễn tả điều bạn thích nhất ở mình để mình đoán.",
+          "Hôn kiểu cánh bướm (chớp lông mi lên má mình) đi.",
+          "Hứa sẽ làm một điều gì đó tốt đẹp cho mình vào ngày mai (bữa sáng, một tin nhắn...).",
+          "Ôm mình từ phía sau.",
+          "Chọn một phẩm chất bạn ngưỡng mộ ở mình và giải thích nó truyền cảm hứng cho bạn như thế nào.",
+          "Bắt chước một cặp đôi nổi tiếng (có thật hoặc trong phim).",
+          "Nắm tay mình và xoay một vòng như đang khiêu vũ.",
+          "Kết thúc thử thách này bằng một câu nói đơn giản và chân thành \"Anh/em hạnh phúc khi ở bên em/anh\".",
+          "Hôn trộm mình khi mình ít ngờ tới nhất (trong vòng 10 phút tới).",
+          "Viết tắt tên của chúng ta ở đâu đó (trên một tờ giấy, trên lớp hơi nước...)."
+        ]
+      }
+    ]
+  },
+  {
+    "title": "Deeptalk",
+    "icon": "💞",
+    "topics": [
+      {
+        "title": "Tiền bạc & tài chính",
+        "icon": "💸",
+        "cards": [
+          "Với anh/em, thế nào được xem là ổn định tài chính và điều đó có ảnh hưởng như thế nào đến mối quan hệ của chúng mình?",
+          "Đã bao giờ anh/em rơi vào tình huống mà vấn đề tiền bạc gây áp lực hoặc tạo ra khó khăn khi chúng mình yêu nhau (hoặc trong mối quan hệ trước đây)? Anh/em đã giải quyết vấn đề đó ra sao?",
+          "Anh/em cảm thấy thế nào về việc chia sẻ chi phí/tài chính với nửa kia? Dưới góc nhìn của anh/em, điều này mang lại lợi ích hay gặp trở ngại gì khi yêu?",
+          "Quá trình nuôi dưỡng từ gia đình và những trải nghiệm trong quá khứ đã ảnh hưởng như thế nào đến quan niệm về tiền bạc và thói quen chi tiêu của anh/em hiện tại?",
+          "Chúng ta hiện đang quản lý tài chính cùng nhau như thế nào? Có điều gì anh/em mong muốn cả hai cùng thay đổi hoặc cải thiện không?",
+          "Mục tiêu tài chính dài hạn của anh/em là gì? Anh/em mong muốn đối phương nên là người đồng hành thế nào để phù hợp với mục tiêu đó?",
+          "Những nỗi lo sợ hoặc bất an lớn nhất của anh/em liên quan đến tiền bạc là gì, và anh/em thấy nó tác động ra sao lên mối quan hệ của chúng mình?",
+          "Làm cách nào để anh/em cân bằng giữa trách nhiệm kiếm tiền và việc tận hưởng cuộc sống, tạo dựng những kỷ niệm đẹp khi yêu?",
+          "Chúng mình đã và đang trao đổi với nhau về các quyết định tài chính như thế nào? Có điểm nào cần thay đổi để các cuộc bàn luận về tiền trở nên thoải mái hơn?",
+          "Dưới góc nhìn của anh/em, tiền bạc đóng vai trò quyết định bao nhiêu phần trăm đối với hạnh phúc và mức độ thỏa mãn trong mối quan hệ này?"
+        ]
+      },
+      {
+        "title": "Cách yêu & ngôn ngữ tình yêu",
+        "icon": "💌",
+        "cards": [
+          "Kể ra một vài hành động hay cử chỉ cụ thể mà khi được đón nhận, anh/em thực sự cảm thấy mình được yêu thương, chăm sóc và trân trọng?",
+          "Đã bao giờ anh/em cảm thấy đối phương không hiểu được cách mà anh/em mong muốn được yêu thương chưa? Nếu có, hãy chia sẻ một ví dụ cụ thể.",
+          "Cách anh/em thường dùng để thể hiện tình cảm với nửa kia là gì? Đã bao giờ anh/em nói thẳng thắn cho người kia biết mình muốn được chăm sóc như thế nào chưa?",
+          "Có nhu cầu hoặc mong muốn nào liên quan đến việc được yêu và quan tâm mà anh/em cảm thấy hiện tại vẫn chưa được đáp ứng trọn vẹn không?",
+          "Những trải nghiệm hoặc mối quan hệ trong quá khứ ảnh hưởng như thế nào đến cách mà anh/em mong muốn được đối xử trong tình cảm hôm nay?",
+          "Anh/em nghĩ việc cả hai có cùng \"ngôn ngữ tình yêu\" (Love Languages) quan trọng đến mức nào? Nếu khác nhau, hai người cần làm gì để vẫn giữ được sự gắn kết tốt?",
+          "Đã bao giờ anh/em cảm thấy khó chịu, ngột ngạt hoặc nảy sinh tranh cãi vì cách thể hiện sự quan tâm của đối phương chưa? Hãy cho ví dụ.",
+          "Theo quan điểm của anh/em, việc giao tiếp thẳng thắn đóng vai trò thế nào trong việc đảm bảo các nhu cầu cảm xúc được đáp ứng?",
+          "Môi trường nuôi dạy và hình mẫu tình cảm từ bố mẹ đã tác động thế nào tới cách mà anh/em định nghĩa về tình yêu hiện tại?",
+          "Kể về một kỷ niệm đáng nhớ nhất mà anh/em thực sự cảm nhận được tình yêu thương và sự quan tâm sâu sắc từ nửa kia?"
+        ]
+      },
+      {
+        "title": "Thương tổn quá khứ & sự bất an",
+        "icon": "🫧",
+        "cards": [
+          "Có trải nghiệm tổn thương nào trong quá khứ ảnh hưởng đến mức độ tin tưởng của anh/em vào mối quan hệ này không? Anh/em đã vượt qua được chưa?",
+          "Anh/em đã bao giờ cảm thấy bất an, lo âu hoặc tự hoài nghi giá trị của bản thân khi yêu em/anh chưa? Anh/em đối diện với cảm giác đó như thế nào?",
+          "Đâu là \"tác nhân kích hoạt\" (trigger) cụ thể dễ khiến anh/em cảm thấy căng thẳng, áp lực hoặc thiếu an toàn nhất trong mối quan hệ này?",
+          "Anh/em đã bao giờ chật vật với các vấn đề sức khỏe tâm lý cá nhân khiến nó ảnh hưởng tiêu cực đến tình cảm của hai đứa chưa? Lúc đó anh/em đã làm gì?",
+          "Khi trải qua cảm giác âu lo hoặc thiếu an toàn, anh/em mong muốn đối phương hỗ trợ, lắng nghe và đồng hành theo cách nào?",
+          "Anh/em có cảm thấy khó khăn khi bộc lộ tâm trạng và cảm xúc thật của mình không? Đối phương có thể làm gì để anh/em cảm thấy an tâm chia sẻ hơn?",
+          "Anh/em thường đối phó với cảm giác thiếu an toàn từ bên trong như thế nào để không làm tổn hại đến sự êm ấm của mối quan hệ?",
+          "Anh/em đã bao giờ tìm đến chuyên gia trị liệu tâm lý hoặc xin lời khuyên chuyên môn để vượt qua tổn thương chưa? Trong tương lai anh/em có sẵn sàng làm vậy nếu cần không?",
+          "Có hành động hay lời nói vô tình nào của em/anh làm anh/em tổn thương sâu sắc mà đến nay vẫn chưa dám chia sẻ lại không? Đâu là điều gây tổn thương nhiều nhất?",
+          "Vết thương từ mối quan hệ cũ có còn để lại bóng ma tâm lý nào trong tình cảm hiện tại không? Có cách nào để đối phương giúp anh/em giải tỏa nỗi sợ đó?",
+          "Có rào cản tâm lý nào đang cản trở khả năng kết nối cảm xúc sâu sắc giữa hai đứa không? Làm sao để chúng mình tạo dựng một môi trường an toàn tuyệt đối cho nhau?",
+          "Anh/em có bao giờ cảm thấy bản thân còn quá nhiều khiếm khuyết, quá \"tồi tệ\" hoặc không xứng đáng với tình yêu của đối phương không? Em/anh có thể làm gì để chứng minh điều ngược lại?"
+        ]
+      },
+      {
+        "title": "Công việc & sự nghiệp",
+        "icon": "🚀",
+        "cards": [
+          "Nghề nghiệp mơ ước trong tương lai của anh/em là gì? Anh/em thấy công việc đó có đồng hành tốt với cuộc sống chung của hai đứa hay có thể gây ra cản trở gì?",
+          "Anh/em có thấy con đường sự nghiệp hiện tại song hành cùng giá trị sống và đam mê của bản thân không? Làm sao để cân bằng giữa công việc và tình yêu?",
+          "Việc đối phương đồng hành, ủng hộ trên con đường sự nghiệp có ý nghĩa quan trọng như thế nào với anh/em? Cụ thể sự hỗ trợ đó là gì?",
+          "Đã bao giờ áp lực công việc hiện tại hay định hướng tương lai tạo ra căng thẳng, tranh cãi hoặc đe dọa sự bền vững của mối quan hệ chưa? Chúng mình cần làm gì để vượt qua?",
+          "Anh/em duy trì sự cân bằng giữa công việc và cuộc sống (work-life balance) như thế nào? Cách nào để đảm bảo mối quan hệ luôn nằm trong danh sách ưu tiên?",
+          "Khi gặp bế tắc và căng thẳng tột độ trong công việc, anh/em đối diện thế nào? Đối phương nên làm gì để trở thành chỗ dựa tinh thần tốt nhất cho anh/em?",
+          "Đã bao giờ anh/em phải đưa ra một quyết định khó khăn trong sự nghiệp có nguy cơ ảnh hưởng lớn đến tình cảm của hai đứa chưa? Lúc đó anh/em đã xử lý thế nào?",
+          "Theo góc nhìn của anh/em, tính chất công việc của hai đứa sẽ tác động qua lại lẫn nhau như thế nào trong tương lai?",
+          "Viễn cảnh của anh/em về việc dung hòa giữa mục tiêu thăng tiến sự nghiệp và kế hoạch xây dựng một mái ấm gia đình chung là gì?",
+          "Anh/em có cảm thấy mình đang duy trì một mối quan hệ lành mạnh với công việc (không bị kiệt sức hay bỏ bê bản thân) không? Đối phương có thể giúp gì để cải thiện tình trạng này?"
+        ]
+      },
+      {
+        "title": "Ranh giới cá nhân",
+        "icon": "🧭",
+        "cards": [
+          {
+            "text": "Trong ngày, khung thời gian nào là thuận tiện và thoải mái nhất để chúng mình có thể nhắn tin, gọi điện hoặc gọi video cho nhau?",
+            "note": "Ranh Giới Về Thời Gian"
+          },
+          {
+            "text": "Trong một tuần, thời lượng lý tưởng anh/em có thể dành riêng cho việc hẹn hò, ăn uống và đi chơi cùng nhau là bao nhiêu? Mức thời gian đó có phù hợp với lịch trình hiện tại không?",
+            "note": "Ranh Giới Về Thời Gian"
+          },
+          {
+            "text": "Sau những mâu thuẫn hay tranh cãi, thời gian im lặng tối đa (cool-down) đối với anh/em là bao lâu? Nếu vượt quá thời gian đó, chúng mình cần làm gì để hòa giải?",
+            "note": "Ranh Giới Về Thời Gian"
+          },
+          {
+            "text": "Anh/em cảm thấy thế nào khi mối quan hệ tạm thời chùng xuống do một trong hai người bước vào giai đoạn quá bận rộn với việc riêng? Làm thế nào để giữ lửa trong thời gian này?",
+            "note": "Ranh Giới Về Thời Gian"
+          },
+          {
+            "text": "Khi trao đổi hoặc tranh luận, đâu là những nguyên tắc bắt buộc cả hai nên tuân thủ để giữ cuộc giao tiếp lành mạnh? (Ví dụ: kiểm soát âm lượng, không dùng từ xúc phạm, không cắt lời, không nhắc chuyện cũ...)",
+            "note": "Ranh Giới Về Tâm Lý & Giao Tiếp"
+          },
+          {
+            "text": "Anh/em có cảm thấy thoải mái khi bộc bạch về các vấn đề tâm lý với đối phương không? Khả năng chịu đựng năng lượng tiêu cực của anh/em tới mức nào? Chúng mình nên cải thiện điều này ra sao?",
+            "note": "Ranh Giới Về Tâm Lý & Giao Tiếp"
+          },
+          {
+            "text": "Những dấu hiệu phát ra khi anh/em đang gặp bất ổn tâm lý và cảm thấy mệt mỏi về mối quan hệ là gì? Lúc đó đối phương nên làm gì để giúp đỡ mà không tạo thêm áp lực?",
+            "note": "Ranh Giới Về Tâm Lý & Giao Tiếp"
+          },
+          {
+            "text": "Có chủ đề, ký ức hay đối tượng nào mà khi đề cập đến, anh/em cảm thấy đặc biệt khó chịu hoặc không muốn đem ra đùa cợt không?",
+            "note": "Ranh Giới Về Tâm Lý & Giao Tiếp"
+          },
+          {
+            "text": "Với anh/em, thế nào là mức chi tiêu hợp lý cho các buổi hẹn hò của hai đứa? Anh/em có một hạn mức cụ thể nào cho \"tình phí\" mỗi tháng không (ví dụ tính theo % thu nhập)?",
+            "note": "Ranh Giới Về Tiền Bạc & Chi Tiêu"
+          },
+          {
+            "text": "(Dành cho các cặp đôi sống chung/kết hôn) Quan điểm của anh/em về việc quản lý tài chính gia đình như thế nào? Anh/em nghĩ sao về việc giao toàn bộ thu nhập cho một người nắm giữ?",
+            "note": "Ranh Giới Về Tiền Bạc & Chi Tiêu"
+          }
+        ]
+      },
+      {
+        "title": "Bạn bè & người yêu",
+        "icon": "🫂",
+        "cards": [
+          "Trong cuộc sống của anh/em, bạn bè và người yêu chiếm vị trí ưu tiên tương quan như thế nào?",
+          "Cách anh/em phân bổ và cân bằng thời gian dành cho bạn bè và người yêu là gì? Có một tỷ lệ hoặc lịch trình cụ thể nào không?",
+          "Đã bao giờ anh/em rơi vào tình thế khó xử phải lựa chọn giữa việc dành thời gian cho bạn bè và ở bên em/anh chưa? Lần đó anh/em đã xử lý thế nào?",
+          "Anh/em thấy việc mỗi người duy trì những tình bạn thân thiết độc lập có vai trò quan trọng đối với sự phát triển cá nhân và hạnh phúc lứa đôi không?",
+          "Đã có bao giờ anh/em cảm thấy đối phương ưu tiên bạn bè hơn người yêu chưa? Hoàn cảnh hay điều gì đã khiến anh/em cảm thấy như vậy?",
+          "Đã khi nào anh/em cảm thấy mình bị đối phương ép buộc phải lựa chọn giữa tình bạn và tình yêu chưa?",
+          "Quan điểm và ranh giới rõ ràng của anh/em về việc người yêu dành thời gian đi chơi riêng hoặc trò chuyện với bạn bè khác giới là gì?",
+          "Anh/em sẽ giải quyết thế nào nếu rơi vào tình huống bạn bè thân thiết của mình không thích đối phương, hoặc ngược lại?",
+          "Anh/em có nghĩ rằng việc duy trì tình bạn với người yêu cũ khi đang ở trong một mối quan hệ tình cảm mới là điều khả thi và nên làm không? Vì sao?",
+          "Anh/em sẽ phản ứng và bảo vệ mối quan hệ ra sao nếu rơi vào trường hợp bạn bè thân thiết của đối phương không ủng hộ hoặc cố tình chia rẽ hai đứa?"
+        ]
+      },
+      {
+        "title": "Gia đình & hôn nhân",
+        "icon": "🏡",
+        "cards": [
+          "Mối quan hệ hiện tại của anh/em với các thành viên trong gia đình như thế nào? Gia đình có ý nghĩa và tầm ảnh hưởng ra sao đối với các quyết định của anh/em?",
+          "Anh/em hình dung thế nào về việc hai gia đình sẽ cùng nhau gặp gỡ, đi du lịch hoặc sum vầy trong các dịp nghỉ lễ, Tết? Anh/em cảm thấy thế nào về điều đó?",
+          "Theo quan điểm của anh/em, mức độ tham gia và can thiệp của gia đình hai bên vào đời sống riêng của chúng mình như thế nào là phù hợp và văn minh?",
+          "Anh/em đã bao giờ cảm thấy tự ti, áp lực hoặc e ngại về xuất thân, địa vị hoặc hoàn cảnh gia đình của đối phương chưa?",
+          "Khi xảy ra bất đồng hoặc xung đột giữa gia đình một bên với đối phương, chúng mình sẽ cùng nhau đứng về phía nào và giải quyết như thế nào?",
+          "Có những hoạt động gắn kết hay truyền thống gia đình nào mà anh/em rất muốn cả hai đứa cùng tham gia cùng bố mẹ hai bên không?",
+          "Anh/em có nghĩ rằng sự khác biệt về nền tảng gia đình, xuất thân và các giá trị truyền thống sẽ ảnh hưởng đến mối quan hệ của chúng ta về lâu dài không? Nếu có, đó là gì?",
+          "Đã bao giờ anh/em cảm thấy khó xử hoặc không thoải mái trước một hành xử cụ thể từ phía gia đình em/anh chưa? Lúc đó anh/em đã xử lý thế nào?",
+          "Ranh giới đỏ mà anh/em muốn đặt ra trước tác động của hai bên gia đình lên những quyết định trọng đại trong cuộc đời của chúng mình (hôn nhân, chỗ ở, con cái) là gì?"
+        ]
+      },
+      {
+        "title": "Chuyện thầm kín & sự thân mật",
+        "icon": "🌶️",
+        "adult": true,
+        "cards": [
+          "Lần gần đây nhất mà anh/em thực sự cảm nhận được rằng đối phương khao khát mình là khi nào, và khoảnh khắc đó diễn ra như thế nào?",
+          "Có điều gì anh/em luôn thầm mong muốn cả hai cùng thử trên giường nhưng lại ngại ngùng tự ngăn mình nói ra không? Điều gì khiến anh/em khó mở lời?",
+          "Đâu là điều khiến anh/em cảm thấy hưng phấn ở thời điểm hiện tại mà trước đây chưa từng có (hoặc ngược lại)? Anh/em nhận thấy sự thay đổi đó từ khi nào?",
+          "Đã từng có khoảng thời gian nào anh/em rất muốn gần gũi nhưng đối phương lại vô tình không nhận ra tín hiệu không? Lúc đó anh/em đã giải tỏa cảm xúc thế nào?",
+          "Có một hành động phi-tình-dục (non-sexual) bình thường nào của em/anh mà anh/em lại thấy cực kỳ quyến rũ và cuốn hút mà đối phương không hề hay biết không?",
+          "Trước khi bước vào cuộc yêu, anh/em cần những yếu tố cảm xúc hay không gian như thế nào để cảm thấy hoàn toàn sẵn sàng và thăng hoa?",
+          "Có một giai đoạn nào trong đời sống ái ân trước đây của chúng mình mà anh/em cảm thấy nhớ nhung muốn quay lại, hay anh/em hài lòng với sự chín chắn hiện tại hơn?",
+          "Điều gì (lời nói, cử chỉ, thái độ) dễ khiến anh/em bị \"tắt ngấm cảm xúc\" ngay lập tức trước khi cuộc yêu kịp bắt đầu?",
+          "Có một địa điểm hay không gian đặc biệt nào mà hai đứa chưa từng thử nhưng anh/em rất muốn cùng nhau trải nghiệm trong thời gian tới không?",
+          "Nếu thời gian quay ngược trở lại và hai đứa một lần nữa là người xa lạ nhưng vẫn giữ trọn sự thấu hiểu hiện tại—điều đầu tiên anh/em muốn làm với em/anh là gì"
+        ]
+      },
+      {
+        "title": "Kế hoạch chung sống",
+        "icon": "🪴",
+        "cards": [
+          "Anh/em hình dung cuộc sống chung dưới một mái nhà sẽ như thế nào? Cuộc sống của anh/em sẽ trở nên tốt đẹp hơn ra sao nếu mỗi ngày đều được nhìn thấy đối phương?",
+          "Khi chúng mình chung sống, các khoản chi phí sinh hoạt thường nhật (tiền nhà, điện nước, ăn uống, phát sinh) sẽ được phân chia và quản lý cụ thể như thế nào?",
+          "Chúng mình sẽ làm cách nào để biến nơi ở thành một \"tổ ấm chung của hai đứa\", chứ không phải là căn phòng ghép tạm của hai cá thể riêng biệt?",
+          "Anh/em có những sở thích cá nhân hàng ngày tốn kém hoặc chiếm dụng không gian (đồ công nghệ, phụ kiện, mỹ phẩm...) không? Khi ở chung, ngân sách và không gian cho sở thích đó sẽ được thu xếp ra sao?",
+          "Về thú cưng (nếu nuôi), quan điểm của anh/em là thú cưng sẽ ngủ ở giường riêng của nó hay được phép ngủ chung giường với hai đứa?",
+          "Tần suất gần gũi thân mật mà anh/em mong muốn mỗi tuần khi đã dọn về ở chung là như thế nào, khi mà điều kiện gặp gỡ đã trở nên thuận tiện hơn rất nhiều?",
+          "Sau một ngày dài làm việc trở về nhà, anh/em cần một khoảng không gian yên tĩnh để nghỉ ngơi trước, hay muốn đối phương quấn quýt và ôm ấp ngay lập tức?",
+          "Thói quen sử dụng điện thoại/máy tính của anh/em mỗi ngày như thế nào? Đối phương có được phép ngắt lời hoặc yêu cầu anh/em buông thiết bị khi cần trao đổi không?",
+          "Mức độ âm lượng nghe nhạc, xem phim giải trí trong nhà của anh/em thế nào? Hai đứa sẽ dung hòa sở thích âm nhạc và nhu cầu yên tĩnh của nhau ra sao?",
+          "Việc nhà (nấu nướng, dọn dẹp, giặt giũ, đi chợ, rửa bát...) sẽ được phân chia cụ thể và linh hoạt theo nguyên tắc nào để cả hai cùng vui vẻ và công bằng?"
+        ]
+      },
+      {
+        "title": "Yêu lại từ đầu",
+        "icon": "💞",
+        "cards": [
+          "Lý do đầu tiên và sâu xa nhất khiến anh/em quyết định mở lòng và lựa chọn yêu em/anh giữa biết bao người là gì?",
+          "Đâu là kỷ niệm đẹp và đáng nhớ nhất trong suốt thời gian bên nhau mà mỗi lần nghĩ lại anh/em đều thấy xúc động?",
+          "Đâu là đức tính, phẩm chất hoặc khả năng nổi bật nhất ở đối phương khiến anh/em luôn yêu thích và tự hào?",
+          "Anh/em cảm thấy đối phương đã từng hỗ trợ và trở thành chỗ dựa tinh thần vững chắc cho mình như thế nào trong những giai đoạn khó khăn nhất?",
+          "Một vài điều giản dị em/anh làm hằng ngày khiến anh/em cảm nhận được sự yêu thương, chăm sóc và trân trọng chân thành nhất?",
+          "Đâu là khoảnh khắc đặc biệt đã đánh thức trái tim anh/em, khiến anh/em nhận ra rằng: \"Mình thực sự đã yêu người này rất nhiều\"?",
+          "Cả hai chúng ta đã có sự phát triển, trưởng thành và hoàn thiện bản thân như thế nào kể từ ngày gắn bó bên nhau?",
+          "Điểm chung sâu sắc nào trong trải nghiệm sống hoặc sở thích đã kéo hai đứa lại gần nhau và giữ lửa cho mối quan hệ này?",
+          "Anh/em nhận thấy mình đã trở thành một phiên bản tốt đẹp hơn, bao dung hơn và hạnh phúc hơn như thế nào nhờ có sự hiện diện của người kia?",
+          "Đâu là một điều nhỏ bé diễn ra mỗi ngày khiến anh/em cảm thấy vô cùng biết ơn cuộc đời vì chúng ta đã tìm thấy và có được nhau?"
+        ]
+      }
+    ]
+  }
+]
