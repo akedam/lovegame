@@ -71,9 +71,8 @@ function buildPool(mode) {
       const { text, note = '' } = typeof card === 'string' ? { text: card } : card;
       const normalized = text.normalize('NFC').toLocaleLowerCase('vi').trim().replace(/\s+/g, ' ');
       const id = JSON.stringify([mode.title, normalized]);
-      const existing = unique.get(id);
-      if (existing && (!existing.adult || topic.adult)) continue;
-      unique.set(id, { id, text, note, topic: topic.title, adult: Boolean(topic.adult) });
+      if (unique.has(id)) continue;
+      unique.set(id, { id, text, note, topic: topic.title });
     }
   }
   return [...unique.values()];
@@ -88,7 +87,6 @@ function saveHistory() {
 }
 
 function openMode(mode) {
-  $('#includeAdult').checked = false;
   state.mode = mode;
   state.pool = buildPool(mode);
   showRoundSetup();
@@ -96,15 +94,12 @@ function openMode(mode) {
 
 function showRoundSetup() {
   $('#modeTitle').textContent = state.mode.title;
-  $('#adultOption').hidden = !state.pool.some(card => card.adult);
   renderRoundOptions();
   show('roundSetup');
 }
 
 function renderRoundOptions() {
-  const includeAdult = $('#includeAdult').checked;
-  const eligible = state.pool.filter(card => includeAdult || !card.adult);
-  const available = eligible.filter(card => !state.seen.has(card.id));
+  const available = state.pool.filter(card => !state.seen.has(card.id));
   const hasHistory = state.pool.some(card => state.seen.has(card.id));
   const options = roundSizes.map(size => makeRoundOption(String(size), 'thẻ', available, size));
   options.push(makeRoundOption('Tất cả', `${available.length} thẻ mới`, available, available.length));
@@ -291,7 +286,6 @@ settings.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && settings.classList.contains('open')) closeSettings();
 });
-$('#includeAdult').addEventListener('change', renderRoundOptions);
 $('#resetHistory').addEventListener('click', resetHistory);
 $('#backGame').addEventListener('click', showRoundSetup);
 $('#skipBtn').addEventListener('click', () => nextCard(false));
