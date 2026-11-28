@@ -1,5 +1,5 @@
 const prefix = 'hai-minh:' + self.registration.scope + ':';
-const cacheName = prefix + 'v1';
+const cacheName = prefix + 'v2';
 const siteFiles = [
   './', './index.html', './game.js', './questions.json',
   './manifest.webmanifest', './app-icon.png', './app-icon.svg'

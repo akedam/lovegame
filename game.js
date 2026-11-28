@@ -2,6 +2,18 @@ const $ = selector => document.querySelector(selector);
 const $$ = selector => [...document.querySelectorAll(selector)];
 const defaultPlayers = ['Người chơi 1', 'Người chơi 2'];
 const playerKey = 'hai-minh-players';
+const historyKey = 'hai-minh-seen-cards';
+const roundSizes = [30, 50, 100];
+
+function readHistory() {
+  try {
+    const entries = JSON.parse(localStorage.getItem(historyKey));
+    if (Array.isArray(entries)) return new Set(entries.filter(entry => typeof entry === 'string'));
+  } catch {
+    // The game can still track cards while the page stays open.
+  }
+  return new Set();
+}
 
 function readPlayers() {
   try {
@@ -17,8 +29,9 @@ function readPlayers() {
 
 const state = {
   players: readPlayers(),
+  seen: readHistory(),
   mode: null,
-  topic: null,
+  pool: [],
   cards: [],
   index: 0,
   scores: [0, 0],
@@ -34,7 +47,7 @@ function show(view) {
   window.scrollTo(0, 0);
 }
 
-function makeTile({ title, icon, adult }, count, onClick) {
+function makeTile({ title, icon }, count, onClick) {
   const button = document.createElement('button');
   button.className = 'deck-card deep';
   const emoji = document.createElement('span');
@@ -47,25 +60,80 @@ function makeTile({ title, icon, adult }, count, onClick) {
   detail.className = 'count';
   detail.textContent = count;
   button.append(emoji, label, detail);
-  if (adult) {
-    const tag = document.createElement('span');
-    tag.className = 'tag';
-    tag.textContent = '18+';
-    button.append(tag);
-  }
   button.addEventListener('click', onClick);
   return button;
 }
 
+function buildPool(mode) {
+  const unique = new Map();
+  for (const topic of mode.topics) {
+    for (const card of topic.cards) {
+      const { text, note = '' } = typeof card === 'string' ? { text: card } : card;
+      const normalized = text.normalize('NFC').toLocaleLowerCase('vi').trim().replace(/\s+/g, ' ');
+      const id = JSON.stringify([mode.title, normalized]);
+      const existing = unique.get(id);
+      if (existing && (!existing.adult || topic.adult)) continue;
+      unique.set(id, { id, text, note, topic: topic.title, adult: Boolean(topic.adult) });
+    }
+  }
+  return [...unique.values()];
+}
+
+function saveHistory() {
+  try {
+    localStorage.setItem(historyKey, JSON.stringify([...state.seen]));
+  } catch {
+    // The in-memory history still prevents repeat cards in this session.
+  }
+}
+
 function openMode(mode) {
+  $('#includeAdult').checked = false;
   state.mode = mode;
-  $('#modeTitle').textContent = mode.title;
-  const tiles = mode.topics.map(topic => makeTile(topic, `${topic.cards.length} thẻ`, () => {
-    if (topic.adult && !confirm('Bộ câu hỏi này dành cho người trưởng thành (18+). Tiếp tục?')) return;
-    startGame(topic);
-  }));
-  $('#topicGrid').replaceChildren(...tiles);
-  show('topics');
+  state.pool = buildPool(mode);
+  showRoundSetup();
+}
+
+function showRoundSetup() {
+  $('#modeTitle').textContent = state.mode.title;
+  $('#adultOption').hidden = !state.pool.some(card => card.adult);
+  renderRoundOptions();
+  show('roundSetup');
+}
+
+function renderRoundOptions() {
+  const includeAdult = $('#includeAdult').checked;
+  const eligible = state.pool.filter(card => includeAdult || !card.adult);
+  const available = eligible.filter(card => !state.seen.has(card.id));
+  const hasHistory = state.pool.some(card => state.seen.has(card.id));
+  const options = roundSizes.map(size => makeRoundOption(String(size), 'thẻ', available, size));
+  options.push(makeRoundOption('Tất cả', `${available.length} thẻ mới`, available, available.length));
+  $('#roundOptions').replaceChildren(...options);
+  $('#availableCards').textContent = available.length
+    ? `Còn ${available.length} thẻ mới. Thẻ đã xuất hiện sẽ không được rút lại.`
+    : 'Đã hết thẻ mới trong lựa chọn này.';
+  $('#resetHistory').hidden = !hasHistory;
+}
+
+function makeRoundOption(label, detail, available, size) {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.className = 'round-option';
+  const title = document.createElement('strong');
+  title.textContent = label;
+  const subtitle = document.createElement('span');
+  subtitle.textContent = detail;
+  button.append(title, subtitle);
+  button.disabled = size === 0 || size > available.length;
+  button.addEventListener('click', () => startGame(available, size));
+  return button;
+}
+
+function resetHistory() {
+  if (!confirm(`Xóa lịch sử thẻ của “${state.mode.title}”? Những thẻ cũ sẽ có thể xuất hiện lại.`)) return;
+  for (const card of state.pool) state.seen.delete(card.id);
+  saveHistory();
+  renderRoundOptions();
 }
 
 function validateCatalog(catalog) {
@@ -88,7 +156,7 @@ async function loadCatalog() {
     const catalog = await response.json();
     if (!validateCatalog(catalog)) throw new Error('Cấu trúc bộ câu hỏi không hợp lệ.');
     const tiles = catalog.map(mode => {
-      const count = mode.topics.reduce((sum, topic) => sum + topic.cards.length, 0);
+      const count = buildPool(mode).length;
       return makeTile(mode, `${count} thẻ`, () => openMode(mode));
     });
     $('#modeGrid').replaceChildren(...tiles);
@@ -108,9 +176,8 @@ function shuffle(cards) {
   return shuffled;
 }
 
-function startGame(topic) {
-  state.topic = topic;
-  state.cards = shuffle(topic.cards);
+function startGame(available, size) {
+  state.cards = shuffle(available).slice(0, size);
   state.index = 0;
   state.scores = [0, 0];
   show('game');
@@ -119,15 +186,18 @@ function startGame(topic) {
 
 function renderCard() {
   const card = state.cards[state.index];
+  if (!state.seen.has(card.id)) {
+    state.seen.add(card.id);
+    saveHistory();
+  }
   const count = state.cards.length;
   $('#turnName').textContent = state.players[state.index % 2];
   $('#turnIndex').textContent = `Lượt ${state.index + 1}`;
-  $('#deckLabel').textContent = state.topic.title;
+  $('#deckLabel').textContent = state.mode.title === 'Thật và thách' ? card.topic : state.mode.title;
   $('#questionNumber').textContent = `${state.index + 1} / ${count}`;
-  $('#questionText').textContent = typeof card === 'string' ? card : card.text;
-  const note = typeof card === 'string' ? '' : card.note || '';
-  $('#questionGroup').textContent = note;
-  $('#questionGroup').hidden = !note;
+  $('#questionText').textContent = card.text;
+  $('#questionGroup').textContent = card.note;
+  $('#questionGroup').hidden = !card.note;
   $('#progressBar').style.width = `${100 * (state.index + 1) / count}%`;
   $('#deckProgress').textContent = `${state.index} lượt đã chơi`;
 }
@@ -155,7 +225,7 @@ function showScores() {
   });
   $('#scoreList').replaceChildren(...rows);
   $('#resultCopy').textContent = `Hai bạn đã cùng chơi ${state.index} lượt.`;
-  $('#playAgain').textContent = state.index < state.cards.length ? 'Tiếp tục ván' : 'Chơi lại';
+  $('#playAgain').textContent = state.index < state.cards.length ? 'Tiếp tục ván' : 'Chọn ván mới';
   show('result');
 }
 
@@ -221,13 +291,15 @@ settings.addEventListener('click', event => {
 document.addEventListener('keydown', event => {
   if (event.key === 'Escape' && settings.classList.contains('open')) closeSettings();
 });
-$('#backGame').addEventListener('click', () => openMode(state.mode));
+$('#includeAdult').addEventListener('change', renderRoundOptions);
+$('#resetHistory').addEventListener('click', resetHistory);
+$('#backGame').addEventListener('click', showRoundSetup);
 $('#skipBtn').addEventListener('click', () => nextCard(false));
 $('#successBtn').addEventListener('click', () => nextCard(true));
 $('#scoreBtn').addEventListener('click', showScores);
 $('#playAgain').addEventListener('click', () => {
   if (state.index < state.cards.length) show('game');
-  else startGame(state.topic);
+  else showRoundSetup();
 });
 $$('[data-home]').forEach(button => button.addEventListener('click', () => show('home')));
 

@@ -2,6 +2,8 @@
 
 Game cho hai người thay phiên trên cùng một điện thoại. Mở link để chơi. Có thể đổi tên người chơi trước hoặc trong ván. Tên lưu trên thiết bị, điểm tính theo từng ván.
 
+Chọn chế độ rồi chọn 30, 50, 100 hoặc tất cả thẻ còn lại. Game trộn câu từ các bộ thẻ của chế độ và lưu lịch sử thẻ đã hiện trên thiết bị. Khi hết thẻ mới, dùng **Đặt lại lịch sử thẻ** nếu muốn chơi lại câu cũ. Chế độ có câu hỏi 18+ sẽ có tùy chọn để đưa các câu đó vào ván.
+
 ## Sửa câu hỏi ngay trên GitHub
 
 1. Mở `questions.json` trong repo, bấm biểu tượng bút chì để sửa.
@@ -21,7 +23,7 @@ Game cho hai người thay phiên trên cùng một điện thoại. Mở link �
 }
 ```
 
-Thêm `"adult": true` vào bộ thẻ nếu muốn hiện nhãn 18+ và hỏi xác nhận trước khi mở. Muốn thêm chế độ trên trang chủ, thêm một mục cùng cấp với hai chế độ hiện có, gồm `title`, `icon` và `topics`. Mỗi chế độ cần có ít nhất một bộ thẻ, mỗi bộ thẻ cần có ít nhất một câu.
+Thêm `"adult": true` để game chỉ rút câu từ bộ đó khi người chơi bật **Bao gồm câu hỏi 18+**. Muốn thêm chế độ trên trang chủ, thêm một mục cùng cấp với hai chế độ hiện có, gồm `title`, `icon` và `topics`. Mỗi chế độ cần có ít nhất một bộ thẻ, mỗi bộ thẻ cần có ít nhất một câu.
 
 ## Đưa game lên HTTPS bằng GitHub Pages
 
